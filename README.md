@@ -1,6 +1,6 @@
 # ux-design-skills
 
-A collection of **8 UX & product-design skills** for [Claude](https://claude.com/claude-code) - reusable, self-contained guidance that helps Claude do real UX work: usability testing, heuristic and accessibility audits, personas, competitive analysis, design critique, inclusive design, and startup pitches.
+A collection of **7 UX & product-design skills** for [Claude](https://claude.com/claude-code) - reusable, self-contained guidance that helps Claude do real UX work: usability testing, heuristic and accessibility audits, personas, competitive analysis, design critique, and inclusive design.
 
 Each skill is a single `SKILL.md` that loads into context when your request matches it. They're written to be **useful to anyone**, not just their author - original wording, no copyrighted or confidential material, and a sensitivity note where the domain calls for one.
 
@@ -15,7 +15,6 @@ Each skill is a single `SKILL.md` that loads into context when your request matc
 | [`heuristic-evaluation`](skills/heuristic-evaluation) | Expert usability inspection (UX audit) against established heuristics |
 | [`persona-builder`](skills/persona-builder) | Evidence-based UX personas + a research discussion guide |
 | [`design-fundamentals`](skills/design-fundamentals) | A working reference for visual & graphic design decisions |
-| [`startup-pitch-kit`](skills/startup-pitch-kit) | Investor pitch deck, teaser, and elevator pitch from a business description |
 | [`accessibility-review`](skills/accessibility-review) | WCAG / IBM accessibility audit with prioritized, criterion-mapped fixes |
 | [`competitive-analysis`](skills/competitive-analysis) | Decision-driving competitive teardown (not a neutral feature grid) |
 | [`inclusive-design`](skills/inclusive-design) | Inclusive & equitable design review + 'copy that cares' - works in any language |
