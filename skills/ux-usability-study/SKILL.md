@@ -8,8 +8,9 @@ description: >-
   report. Use this whenever the user wants to run, plan, prepare, or moderate
   usability testing, user testing, or a usability study; wants to recruit or
   screen test participants; needs a test script, tasks, or scenarios; needs to
-  take structured notes during sessions; or wants to synthesize session
-  observations into prioritized findings. Trigger even when the user only
+  take structured notes during sessions; or wants to synthesize observations
+  from real user/participant sessions into prioritized findings (that synthesis
+  belongs here, not to heuristic evaluation). Trigger even when the user only
   describes the situation ("we're about to watch five people use our checkout
   flow") without naming "usability testing" explicitly.
 ---

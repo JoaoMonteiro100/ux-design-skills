@@ -1,19 +1,19 @@
 ---
 name: inclusive-design
 description: >-
-  Reviews products, flows, forms, and copy through an inclusive and equitable
-  design lens — surfacing who a design excludes and how to widen it — and rewrites
-  language to be more inclusive ("copy that cares"). Use whenever the user wants to
-  make a design or any writing more inclusive, equitable, or welcoming; is designing
-  names/identity/gender/pronoun fields, sign-up forms, or anything collecting
-  personal data; worries about excluding, misrepresenting, or outing users; wants
-  imagery/defaults checked for bias; or wants copy reviewed for gendered,
-  racialized, ableist, or otherwise non-inclusive language. Reach for it on
-  identity/safety and inclusive-language questions even when "inclusive design"
-  isn't named. It reasons from patterns — catching "congressman" from the same rule
-  as "fireman" — and works in ANY language (gender-neutral alternatives and
-  sensitive terms in Portuguese, Spanish, French), not just English. Context-aware,
-  centered on user safety — not blanket word-banning.
+  Reviews products, forms, and copy through an inclusive, equitable lens —
+  surfacing who a design excludes and how to widen it — and rewrites language to be
+  more inclusive ("copy that cares"). Use whenever the user wants a design or any
+  writing made more inclusive, equitable, or welcoming; is designing
+  names/identity/gender/pronoun fields or sign-up forms; worries about excluding,
+  misrepresenting, or outing users; or wants copy reviewed for gendered, racialized,
+  ableist, or otherwise non-inclusive language. Reach for it on identity,
+  representation, and inclusive-language questions even when "inclusive design"
+  isn't named. It reasons from patterns (catching "congressman" from the same rule
+  as "fireman") and works in ANY language, not just English. NOT for
+  disability/assistive-tech accessibility (screen readers, keyboard, contrast,
+  WCAG) — that's the accessibility-review skill. Context-aware, centered on user
+  safety, not blanket word-banning.
 ---
 
 # Inclusive Design ("Designing from the Margins")
