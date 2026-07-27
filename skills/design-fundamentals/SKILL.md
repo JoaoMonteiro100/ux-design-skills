@@ -188,6 +188,14 @@ Design* (Josef Müller-Brockmann) for grids; *Universal Principles of Design*
 Experience* (Jesse James Garrett) for how visual design sits within UX; and
 foundational writing on color systems for palette theory.
 
+## Bundled tools
+
+- `scripts/scales.py` — generate an exact modular **type scale**
+  (`type --base 16 --ratio 1.25`) and a **color tint/shade ramp** with per-stop
+  WCAG contrast against white and black (`color --base "#2456E0" --steps 9`). Use
+  it so the scale is reproducible rather than hand-rounded, and so palette stops
+  come with their contrast already computed.
+
 ## Pairs well with
 
 - **heuristic-evaluation** / **accessibility-review** — the fundamentals here underlie many findings in both.

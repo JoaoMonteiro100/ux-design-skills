@@ -229,6 +229,18 @@ clearly marked `[placeholders]` for anything project-specific (dates, incentive
 amounts, product names, legal specifics) rather than inventing details, and keep
 the wording original and plain.
 
+## Bundled tools
+
+- `scripts/sus.py` — score the System Usability Scale from participants' 10-item
+  responses (the fixed +/− and ×2.5 math) with an interpretation against the ~68
+  benchmark. E.g. `python scripts/sus.py 4 2 4 2 5 1 4 2 5 1`.
+- `scripts/discovery_rate.py` — the problem-discovery curve `1−(1−L)^n`; use it to
+  justify a sample size and show diminishing returns instead of just asserting
+  "five users is enough." E.g. `python scripts/discovery_rate.py --users 5`.
+
+Prefer running these over doing the arithmetic by hand — both formulas are easy to
+get subtly wrong.
+
 ## Pairs well with
 
 - **persona-builder** — define the representative users you recruit and write tasks for.

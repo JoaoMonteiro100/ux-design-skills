@@ -180,6 +180,22 @@ location / barrier / WCAG criterion / level / severity / fix / status) when the
 user wants to track remediation. Use `[placeholders]` for anything you couldn't
 verify, and clearly separate confirmed findings from "likely — needs testing."
 
+## Bundled tools & automated checks
+
+- `scripts/contrast.py <fg> <bg>` — exact WCAG contrast ratio and per-threshold
+  pass/fail (used in the contrast check above). Accepts hex, `rgb()`, or basic
+  names.
+- `scripts/readability.py "<text>"` — Flesch Reading Ease / grade level, for
+  plain-language and cognitive-accessibility checks (relevant to WCAG 3.1.5 and
+  cognitive load generally).
+- **For the automated ~30%** — missing `alt`, unlabeled inputs, name/role/value,
+  missing `lang`, and similar mechanical failures — point the user to the free,
+  well-maintained scanners (**axe / axe DevTools, Google Lighthouse, Pa11y,
+  WAVE**) rather than hand-checking them. Don't reinvent those. This skill focuses
+  on the ~70% they can't catch: meaningful focus and reading order, whether alt
+  text is actually *good*, sensible error recovery, and real keyboard/screen-
+  reader operability.
+
 ## Pairs well with
 
 - **heuristic-evaluation** — general usability audit; run both to cover usability *and* accessibility.

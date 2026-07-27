@@ -19,6 +19,8 @@ Each skill is a single `SKILL.md` that loads into context when your request matc
 | [`competitive-analysis`](skills/competitive-analysis) | Decision-driving competitive teardown (not a neutral feature grid) |
 | [`inclusive-design`](skills/inclusive-design) | Inclusive & equitable design review + 'copy that cares' - works in any language |
 
+Some skills bundle small **helper scripts** they run instead of eyeballing — exact WCAG contrast ratios and readability (accessibility-review), System Usability Scale scoring and the problem-discovery sample-size curve (ux-usability-study), and type-scale / color-ramp generation (design-fundamentals). For the automated portion of accessibility, the skill points you to free tools like axe and Lighthouse rather than reinventing them.
+
 ## Composing these skills
 
 They're designed to work together across a product-design lifecycle, not just in isolation:
