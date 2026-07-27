@@ -141,17 +141,18 @@ them, and clearly mark any persona built without research as **provisional**
 with its assumptions listed. When you do have research, tie attributes back to
 what the evidence supports.
 
-## Originality & sensitivity note
+## Pairs well with
 
-The persona structure and guidance here reflect standard, widely-taught UX
-practice, written originally. Grounding personas in the user's **own** real user
-research — interviews, analytics, support data — is exactly right and encouraged;
-that's the point of the skill. Personas are normally de-identified aggregates, so
-prefer summarizing patterns over carrying individual names or contact details
-into the output.
+- **ux-usability-study** — personas define who you recruit and screen for.
+- **competitive-analysis** — understand the market and alternatives your personas live in.
+- **inclusive-design** — pressure-test personas against who they might leave out.
 
-Two narrow cautions: (1) don't reproduce a third party's copyrighted persona
-*template wording* — generate original structure instead; and (2) when producing
-a generic **illustrative** example to demonstrate the format (rather than the
-user's actual deliverable), invent fictional data rather than real individuals'
+## Sensitivity
+
+Grounding personas in the user's **own** research — interviews, analytics,
+support data — is exactly right and encouraged. Personas are normally
+de-identified aggregates, so summarize patterns rather than carrying real
+individuals' names or contact details into the output. Two cautions about *other
+people's* material: don't reproduce a third party's copyrighted persona template,
+and in a generic illustrative example use fictional data, not real people's
 personal information.

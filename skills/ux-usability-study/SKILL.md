@@ -228,11 +228,16 @@ clearly marked `[placeholders]` for anything project-specific (dates, incentive
 amounts, product names, legal specifics) rather than inventing details, and keep
 the wording original and plain.
 
-## A note on sources and originality
+## Pairs well with
 
-The methodology here reflects widely-established, industry-standard usability
-practice (as taught by Nielsen Norman Group, usability.gov, and the broader UX
-field). It is written to be original and shareable. When producing materials for
-a user, generate fresh wording rather than reproducing any specific
-organization's copyrighted templates, and don't present another company's
-confidential research as an example.
+- **persona-builder** — define the representative users you recruit and write tasks for.
+- **heuristic-evaluation** / **accessibility-review** — expert audits that complement testing with real users.
+- **inclusive-design** — check the flow and its copy for exclusion before you test.
+
+## Sources
+
+This methodology reflects widely-established usability practice (Nielsen Norman
+Group, usability.gov, the broader UX field) and is written to be shared freely.
+The only caution is about *other people's* material: don't reproduce a specific
+organization's copyrighted templates verbatim, and don't present another
+company's confidential research as an example.

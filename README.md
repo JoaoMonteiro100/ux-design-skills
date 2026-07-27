@@ -19,6 +19,21 @@ Each skill is a single `SKILL.md` that loads into context when your request matc
 | [`competitive-analysis`](skills/competitive-analysis) | Decision-driving competitive teardown (not a neutral feature grid) |
 | [`inclusive-design`](skills/inclusive-design) | Inclusive & equitable design review + 'copy that cares' - works in any language |
 
+## Composing these skills
+
+They're designed to work together across a product-design lifecycle, not just in isolation:
+
+```
+    persona-builder ──▶ ux-usability-study ──▶ (synthesis / findings)
+          │                    │                        │
+          ▼                    ▼                        ▼
+  competitive-analysis   design-fundamentals    heuristic-evaluation
+                                                 accessibility-review
+                                                 inclusive-design
+```
+
+A typical flow: define who you're serving (**persona-builder**) and the landscape you're serving them in (**competitive-analysis**) → test the experience with real users (**ux-usability-study**) → and audit it from three expert angles — usability (**heuristic-evaluation**), accessibility (**accessibility-review**), and inclusion (**inclusive-design**) — with **design-fundamentals** as the reference underneath. Each skill's own README lists what it pairs with.
+
 ## Install
 
 Skills are plain folders. Copy the ones you want into your Claude skills directory:

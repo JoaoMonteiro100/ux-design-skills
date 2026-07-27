@@ -142,10 +142,14 @@ strategy/pitch review. Mark inferences and unknowns clearly, cite where claims
 come from, and keep the synthesis section the centerpiece — that's where the
 value is.
 
-## Originality & accuracy note
+## Pairs well with
 
-This encodes standard competitive-strategy practice in original wording. Base
-competitor claims on real, checkable evidence; explicitly flag anything inferred
-or uncertain, and never fabricate a competitor's pricing, features, metrics, or
-plans — an unverified claim presented as fact undermines the whole analysis and
-can mislead a real decision.
+- **persona-builder** — ground the analysis in the customer and job you're serving.
+- **ux-usability-study** — validate the "where we win" hypotheses with real users.
+
+## Accuracy
+
+Base competitor claims on real, checkable evidence; explicitly flag anything
+inferred or uncertain, and never fabricate a competitor's pricing, features,
+metrics, or plans — an unverified claim presented as fact undermines the whole
+analysis and can mislead a real decision.

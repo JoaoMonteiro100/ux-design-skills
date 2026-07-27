@@ -188,9 +188,14 @@ Design* (Josef Müller-Brockmann) for grids; *Universal Principles of Design*
 Experience* (Jesse James Garrett) for how visual design sits within UX; and
 foundational writing on color systems for palette theory.
 
-## Originality note
+## Pairs well with
 
-This reference states general, field-wide design principles in original wording.
-It intentionally does not reproduce text, figures, or specific phrasings from any
-book or copyrighted source — the works above are cited only as further reading.
-Keep outputs original.
+- **heuristic-evaluation** / **accessibility-review** — the fundamentals here underlie many findings in both.
+- **inclusive-design** — pair visual clarity with inclusive, equitable choices.
+
+## Sources
+
+The books listed above are cited as **further reading only**. This reference
+states general, field-wide principles in its own words and does not reproduce
+their text or figures — so don't paste copyrighted passages from those works into
+outputs; cite them and paraphrase.

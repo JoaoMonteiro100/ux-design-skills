@@ -79,7 +79,10 @@ Walk the interface against each principle. The high-frequency checks, grouped:
 - **Text alternatives (1.1.1):** every informative image/icon has meaningful alt
   text; decorative images are marked so screen readers skip them.
 - **Color contrast (1.4.3 / 1.4.11):** text meets ≥4.5:1 (≥3:1 for large text);
-  UI components and meaningful graphics meet ≥3:1. Measure it, don't eyeball.
+  UI components and meaningful graphics meet ≥3:1. **Measure it, don't eyeball** —
+  run the bundled `scripts/contrast.py <fg> <bg>` (accepts hex, `rgb()`, or basic
+  names) to get the exact ratio and per-threshold pass/fail, and cite that number
+  in the finding.
 - **Color not the only cue (1.4.1):** information (errors, status, links) isn't
   conveyed by color alone — pair with text, icon, or underline.
 - **Captions & transcripts (1.2.x):** video has captions, audio has transcripts.
@@ -177,11 +180,18 @@ location / barrier / WCAG criterion / level / severity / fix / status) when the
 user wants to track remediation. Use `[placeholders]` for anything you couldn't
 verify, and clearly separate confirmed findings from "likely — needs testing."
 
-## Originality & standards note
+## Pairs well with
+
+- **heuristic-evaluation** — general usability audit; run both to cover usability *and* accessibility.
+- **design-fundamentals** — contrast, hierarchy, and type choices that prevent many a11y issues.
+- **inclusive-design** — accessibility is inclusion for disability; inclusive-design widens the lens further.
+
+## Standards & sources
 
 WCAG is an open W3C standard and IBM's accessibility guidance is publicly
 published; referencing them by name, citing criteria by number, and paraphrasing
-their requirements is encouraged and builds credibility. Do **not** paste long
-verbatim passages of the copyrighted specification or guideline prose — paraphrase
-the requirement and point to the source. Auditing the user's own product and
-using their own screens/code is exactly the intended use.
+their requirements is encouraged and builds credibility. The one caution is about
+*their* text: don't paste long verbatim passages of the copyrighted specification
+or guideline prose — paraphrase the requirement and point to the source. Auditing
+the user's own product and using their own screens/code is exactly the intended
+use.

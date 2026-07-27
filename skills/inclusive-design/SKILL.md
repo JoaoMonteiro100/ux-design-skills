@@ -227,7 +227,13 @@ while discussing groups; acknowledge trade-offs honestly rather than presenting
 one right answer; and stay humble — you're surfacing considerations for a human to
 weigh, not issuing verdicts.
 
-## Sources & originality
+## Pairs well with
+
+- **accessibility-review** — inclusion for disability, in depth, against WCAG/IBM.
+- **heuristic-evaluation** — general usability audit alongside the inclusion lens.
+- **persona-builder** — build personas that represent the margins, not just the center.
+
+## Sources
 
 This skill distills the talk *"Designing from the Margins"* and draws on
 well-known inclusive-design work: Microsoft's **Inclusive Design Toolkit** (the
@@ -235,5 +241,4 @@ permanent/temporary/situational Persona Spectrum, "solve for one, extend to
 many"), Kat Holmes's **_Mismatch: How Inclusion Shapes Design_**, the disability-
 rights concept of the **curb-cut effect**, and writing such as Sara
 Wachter-Boettcher's **_Technically Wrong_**. Reference these by name to credit and
-deepen — the wording here is original; generate fresh wording in outputs rather
-than reproducing any source's text.
+deepen.

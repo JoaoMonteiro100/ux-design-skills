@@ -175,14 +175,17 @@ recommendation/status is the natural format for triage). Use clearly marked
 `[placeholders]` for anything you can't observe, and never invent findings about
 an interface you haven't actually seen.
 
-## Originality note
+## Pairs well with
 
-The methodology here reflects standard, widely-taught usability-inspection
-practice. Nielsen's ten heuristics are an established, freely-referenced
-framework; the wording above is an original paraphrase. Evaluating the user's
-**own** product and working from their own screens, notes, and prior findings is
-exactly the intended use — encouraged, not restricted. Two narrow cautions: (1)
-generate fresh wording in outputs rather than reproducing a third party's
-copyrighted text (e.g. a paid inspection template); and (2) when producing a
-generic **illustrative** example to demonstrate the format, invent fictional
-findings rather than copying some other organization's confidential evaluation.
+- **accessibility-review** — run alongside for the a11y dimension; together they cover usability *and* accessibility.
+- **ux-usability-study** — expert inspection is fast and cheap; user testing tells you what people actually do. Use both.
+- **design-fundamentals** — the underlying principles behind many heuristic findings.
+
+## Sources & scope
+
+Nielsen's ten heuristics are an established framework you can name and reference
+freely. Evaluating the user's **own** product — their screens, notes, prior
+findings — is exactly the intended use. Two cautions about *other people's*
+material: don't reproduce a third party's copyrighted text (e.g. a paid
+inspection template), and when you invent an illustrative example, use fictional
+findings rather than another organization's confidential evaluation.
